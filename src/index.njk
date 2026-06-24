@@ -1,0 +1,30 @@
+---
+layout: layouts/base.njk
+includeFilters: true
+title: Current Reads
+description: Books I'm reading, have read, and want to read.
+---
+
+<section class="hero">
+  <h1>
+  <span class="highlight"><span>Current reads</span></span>
+  </h1>
+  <p>{{ site.description }}</p>
+</section>
+
+<section class="filters" aria-label="Filter books by status">
+  <div class="filter-tabs" role="tablist" aria-label="Book status">
+    <button class="filter-tab" type="button" role="tab" id="tab-all" aria-selected="true" aria-controls="book-grid" data-filter="all">All</button>
+    <button class="filter-tab" type="button" role="tab" id="tab-reading" aria-selected="false" aria-controls="book-grid" data-filter="reading">Reading</button>
+    <button class="filter-tab" type="button" role="tab" id="tab-finished" aria-selected="false" aria-controls="book-grid" data-filter="finished">Finished</button>
+    <button class="filter-tab" type="button" role="tab" id="tab-want-to-read" aria-selected="false" aria-controls="book-grid" data-filter="want-to-read">Want to read</button>
+  </div>
+</section>
+
+<section id="book-grid" class="book-grid" role="tabpanel" aria-labelledby="tab-all">
+  {% for book in collections.books %}
+    {% include "partials/book-card.njk" %}
+  {% else %}
+    <p>No books yet. Add a Markdown file to <code>src/books/</code> to get started.</p>
+  {% endfor %}
+</section>

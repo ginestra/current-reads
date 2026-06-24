@@ -1,0 +1,24 @@
+<article class="book-card" data-status="{{ book.data.status }}">
+  <a class="card-link" href="/books/{{ book.fileSlug }}/">
+    <div class="card-cover">
+      <img
+        src="{{ book.data.cover }}"
+        alt="Cover of {{ book.data.title }} by {{ book.data.author }}"
+        width="320"
+        height="480"
+        loading="lazy"
+      >
+    </div>
+    <div class="card-body">
+      <span class="status-badge">{{ book.data.status | statusLabel }}</span>
+      <h2>{{ book.data.title }}</h2>
+      <p class="card-author">by {{ book.data.author }}</p>
+      {% if book.data.rating %}
+        {{ book.data.rating | stars | safe }}
+      {% endif %}
+      {% if book.templateContent %}
+        <p class="card-excerpt">{{ book.templateContent | excerpt(120) }}</p>
+      {% endif %}
+    </div>
+  </a>
+</article>

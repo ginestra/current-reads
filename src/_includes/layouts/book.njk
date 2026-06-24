@@ -1,0 +1,38 @@
+---
+layout: layouts/base.njk
+---
+<article class="book-detail">
+  <a class="back-link button-link" href="/#{{ status }}">← Back to all books</a>
+
+  <div class="book-detail-cover">
+    <img
+      src="{{ cover }}"
+      alt="Cover of {{ title }} by {{ author }}"
+      width="280"
+      height="420"
+    >
+  </div>
+
+  <div>
+    <span class="status-badge">{{ status | statusLabel }}</span>
+    <h1>{{ title }}</h1>
+    <p class="card-author">by {{ author }}</p>
+
+  {% if rating %}
+    <div>{{ rating | stars | safe }}</div>
+  {% endif %}
+
+    <ul class="book-meta">
+      {% if dateStarted %}
+      <li><strong>Started:</strong> {{ dateStarted | formatDate }}</li>
+      {% endif %}
+      {% if dateFinished %}
+      <li><strong>Finished:</strong> {{ dateFinished | formatDate }}</li>
+      {% endif %}
+    </ul>
+
+    <div class="book-content">
+      {{ content | safe }}
+    </div>
+  </div>
+</article>

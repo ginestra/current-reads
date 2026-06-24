@@ -1,0 +1,15 @@
+{
+  "title": "Current Reads",
+  "description": "Books I'm reading, have read, and want to read — with short reviews and ratings.",
+  "author": "Ginestra Ferraro",
+  "url": "https://ginestra.github.io/current-reads",
+  "mainSite": {
+    "label": "thatsmood.com",
+    "url": "https://www.thatsmood.com/"
+  },
+  "social": {
+    "github": "https://github.com/ginestra",
+    "mastodon": "https://mastodon.social/@ginez_17",
+    "linkedin": "https://linkedin.com/in/ginestraferraro/"
+  }
+}

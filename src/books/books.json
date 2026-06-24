@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/book.njk",
+  "permalink": "/books/{{ page.fileSlug }}/",
+  "tags": ["books"]
+}

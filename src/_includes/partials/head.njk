@@ -1,0 +1,8 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% if title and title != site.title %}{{ title }} · {% endif %}{{ site.title }} · {{ site.author }}</title>
+<meta name="description" content="{% if description %}{{ description }}{% else %}{{ site.description }}{% endif %}">
+<meta name="author" content="{{ site.author }}">
+<link rel="icon" href="/assets/img/gi-favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{ brand.font.url }}">
+<link rel="stylesheet" href="/assets/css/main.css">

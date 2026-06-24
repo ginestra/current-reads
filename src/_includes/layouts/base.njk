@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="">
+  <head>
+    {% include "partials/head.njk" %}
+  </head>
+  <body>
+    {% include "partials/header.njk" %}
+    <main id="main-content" class="container">
+      {{ content | safe }}
+    </main>
+    {% include "partials/footer.njk" %}
+    <script src="/assets/js/theme.js" defer></script>
+    {% if includeFilters %}
+    <script src="/assets/js/filters.js" defer></script>
+    {% endif %}
+  </body>
+</html>

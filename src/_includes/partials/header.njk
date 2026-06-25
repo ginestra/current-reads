@@ -1,15 +1,15 @@
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo-link" href="/">
+    <a class="logo-link" href="{{ '/' | url }}">
       <span class="logo-badge">
-        <img src="/assets/img/gi-logo.svg" alt="" width="32" height="32">
+        <img src="{{ '/assets/img/gi-logo.svg' | url }}" alt="" width="32" height="32">
       </span>
       <span class="logo-text">{{ site.title }}</span>
     </a>
 
     <div class="header-actions">
       <nav class="main-nav" aria-label="Main">
-        <a class="nav-link is-active" href="/">Books</a>
+        <a class="nav-link is-active" href="{{ '/' | url }}">Books</a>
         <a class="nav-link" href="{{ site.mainSite.url }}">{{ site.mainSite.label }}</a>
       </nav>
       <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle dark mode">

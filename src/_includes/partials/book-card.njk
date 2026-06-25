@@ -1,5 +1,5 @@
 <article class="book-card" data-status="{{ book.data.status }}">
-  <a class="card-link" href="/books/{{ book.fileSlug }}/">
+  <a class="card-link" href="{{ ('/books/' ~ book.fileSlug ~ '/') | url }}">
     <div class="card-cover">
       <img
         src="{{ book.data.cover }}"

@@ -2,7 +2,7 @@
 layout: layouts/base.njk
 ---
 <article class="book-detail">
-  <a class="back-link button-link" href="/#{{ status }}">← Back to all books</a>
+  <a class="back-link button-link" href="{{ ('/#' ~ status) | url }}">← Back to all books</a>
 
   <div class="book-detail-cover">
     <img

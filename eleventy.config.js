@@ -1,5 +1,8 @@
 const { DateTime } = require("luxon");
 
+const isGitHubPagesBuild = process.env.GITHUB_ACTIONS === "true";
+const pathPrefix = isGitHubPagesBuild ? "/current-reads/" : "/";
+
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
 
@@ -83,6 +86,7 @@ module.exports = function (eleventyConfig) {
   });
 
   return {
+    pathPrefix,
     dir: {
       input: "src",
       output: "_site",

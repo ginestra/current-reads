@@ -1,6 +1,6 @@
 ---
 title: "Demon Copperhead"
-author: "Barbara Kingslover"
-status: want-to-read
+author: "Barbara Kingsolver"
+status: reading
 cover: //upload.wikimedia.org/wikipedia/en/6/6e/Demon_Copperhead_%28Barbara_Kingsolver%29.png
 ---
